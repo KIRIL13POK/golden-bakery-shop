@@ -1,0 +1,9 @@
+# Archivos temporales
+*.tmp
+*.log
+
+# Configuracion local de VS Code
+.vscode/
+
+# Archivos generados por Windows
+Thumbs.db
