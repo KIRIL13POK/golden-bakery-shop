@@ -1,0 +1,13 @@
+# Golden Bakery Shop
+
+Proyecto académico del ciclo Desarrollo de Aplicaciones Web (DAW).
+
+## Objetivos
+
+- Practicar el control de versiones con Git.
+- Trabajar con repositorios locales y remotos.
+- Repasar HTML, CSS, Flexbox, Grid y diseño responsive.
+
+## Tecnologías
+
+HTML5, CSS3, Git y GitHub.
