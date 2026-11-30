@@ -83,3 +83,16 @@ h2 {
   font-weight: bold;
   text-decoration: none;
 }
+
+/* 3 */
+/* Maquetación del contenido de la cabecera:
+   .contenido__header agrupa el título y el logo con Flexbox.
+   flex-direction: column los dispone en vertical.
+   El eje principal es vertical y el transversal, horizontal.
+   align-items: center los centra en el eje transversal.
+*/
+.contenido__header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
