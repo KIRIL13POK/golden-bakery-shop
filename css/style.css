@@ -7,3 +7,29 @@ div {
 header, main, section, footer, nav {
     border: 1px solid blue;
 }
+
+/* Modelo de caja global:
+   Todos los elementos y pseudoelementos usan border-box.
+   El ancho declarado incluye el contenido, el padding y el borde.
+   Así, añadir padding o bordes no aumenta el tamaño exterior.
+   Esto facilita controlar las dimensiones de cada elemento.
+*/
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  padding: 1.5rem 0;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
