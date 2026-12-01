@@ -96,3 +96,18 @@ h2 {
   flex-direction: column;
   align-items: center;
 }
+
+/* Presentación de la sección introductoria */
+.sobre-nosotros {
+  width: 90%;
+  max-width: 1200px;
+  margin-inline: auto;
+  text-align: center;
+}
+
+/* Facilita la lectura del texto */
+.sobre-nosotros p {
+  max-width: 700px;
+  margin-inline: auto;
+  line-height: 1.6;
+}
