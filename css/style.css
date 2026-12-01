@@ -134,3 +134,17 @@ h2 {
   height: auto;
   margin: 0 auto 1rem;
 }
+
+/* Limita y centra el contenedor del vídeo */
+.video.contenedor {
+  width: 90%;
+  max-width: 300px;
+  margin-inline: auto;
+}
+
+/* Adapta el reproductor al contenedor */
+.video.contenedor video {
+  display: block;
+  width: 100%;
+  height: auto;
+}
