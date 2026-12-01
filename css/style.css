@@ -111,3 +111,26 @@ h2 {
   margin-inline: auto;
   line-height: 1.6;
 }
+/* Rejilla de productos destacados */
+.productos-destacados .productos__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Presentación de cada producto */
+.productos-destacados .producto {
+  padding: 1rem;
+  border: 1px solid #d9d9d9;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+/* Imagen adaptable dentro de la tarjeta */
+.productos-destacados .producto img {
+  display: block;
+  width: 100%;
+  max-width: 260px;
+  height: auto;
+  margin: 0 auto 1rem;
+}
