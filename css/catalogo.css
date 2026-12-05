@@ -1,59 +1,75 @@
-/* Texto introductorio del catálogo */
+/* Superficie y texto del catálogo */
 .catalogo__texto {
   width: 90%;
   max-width: 900px;
   margin: 3rem auto;
+<<<<<<< HEAD
+=======
+  color: #35483a;
+>>>>>>> 97d2211 (Rediseña el catalogo con imagenes circulares y productos destacados)
   text-align: center;
   line-height: 1.7;
 }
 
-/* Rejilla adaptable de productos */
 .catalogo {
   width: 90%;
   max-width: 1200px;
-  margin-inline: auto;
+  margin: 0 auto 3rem;
+  padding: 2rem;
+  background-color: #edf0e3;
+  border-radius: 1.5rem;
 }
 
+/* Tres columnas: la del medio tiene más espacio */
 .catalogo .productos__grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 1.5rem;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.2fr) minmax(0, 0.9fr);
+  align-items: center;
+  gap: 2rem 1.25rem;
 }
 
-/* Tarjetas de producto */
+/* Contenido vertical de cada producto */
 .catalogo .producto {
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 1rem;
-  background-color: #ffffff;
-  border: 1px solid #d9d9d9;
-  border-radius: 12px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  gap: 0.75rem;
+  padding: 1.25rem 1rem;
+  color: #35483a;
   text-align: center;
+  border-radius: 1.5rem;
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
-.catalogo .producto:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
+/* Destaca el producto central de cada fila */
+.catalogo .producto:nth-child(3n + 2) {
+  padding: 1.5rem 1.25rem;
+  background-color: #dfe6d1;
+  box-shadow: 0 8px 20px rgba(48, 65, 48, 0.14);
 }
 
-/* Imágenes con un marco uniforme, sin recortar el producto */
+/* Imágenes redondas */
 .catalogo .producto img {
-  display: block;
-  width: 100%;
-  max-width: 260px;
-  height: 220px;
-  object-fit: contain;
-  margin-bottom: 1rem;
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  object-position: center;
+  border: 6px solid #f8f6ea;
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px #c69b37;
 }
 
-/* Texto de las tarjetas */
+/* Imagen más grande en las tarjetas centrales */
+.catalogo .producto:nth-child(3n + 2) img {
+  width: 240px;
+  height: 240px;
+}
+
+/* Títulos y descripciones */
 .catalogo .producto h3 {
-  margin: 0 0 0.75rem;
-  color: #c99a2e;
-  font-size: 1.15rem;
+  margin: 0;
+  color: #35483a;
+  font-size: 1.2rem;
 }
 
 .catalogo .producto__descripcion {
@@ -62,17 +78,39 @@
   line-height: 1.5;
 }
 
-/* Ajustes para pantallas pequeñas */
-@media (max-width: 480px) {
-  .catalogo__texto {
-    margin-block: 2rem;
+/* Efecto suave al pasar el ratón */
+.catalogo .producto:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 24px rgba(48, 65, 48, 0.2);
+}
+
+/* En tablet, todas las tarjetas recuperan el mismo tamaño */
+@media (max-width: 800px) {
+  .catalogo .productos__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .catalogo .producto:nth-child(3n + 2) {
+    padding: 1.25rem 1rem;
+    background-color: transparent;
+    box-shadow: none;
+  }
+
+  .catalogo .producto:nth-child(3n + 2) img {
+    width: 180px;
+    height: 180px;
+  }
+}
+
+/* En móvil, una tarjeta por fila */
+@media (max-width: 560px) {
+  .catalogo {
+    width: 94%;
+    padding: 1rem;
   }
 
   .catalogo .productos__grid {
-    gap: 1rem;
-  }
-
-  .catalogo .producto {
-    padding: 0.875rem;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
   }
 }
