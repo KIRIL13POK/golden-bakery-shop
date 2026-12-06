@@ -1,12 +1,6 @@
 /* Delimitación visual de los contenedores */
 
-div {
-    border: 1px solid red;
-}
 
-header, main, section, footer, nav {
-    border: 1px solid blue;
-}
 
 /* 1 
 Modelo de caja global:

@@ -1,0 +1,78 @@
+/* Texto introductorio del catálogo */
+.catalogo__texto {
+  width: 90%;
+  max-width: 900px;
+  margin: 3rem auto;
+  text-align: center;
+  line-height: 1.7;
+}
+
+/* Rejilla adaptable de productos */
+.catalogo {
+  width: 90%;
+  max-width: 1200px;
+  margin-inline: auto;
+}
+
+.catalogo .productos__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Tarjetas de producto */
+.catalogo .producto {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem;
+  background-color: #ffffff;
+  border: 1px solid #d9d9d9;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.catalogo .producto:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
+}
+
+/* Imágenes con un marco uniforme, sin recortar el producto */
+.catalogo .producto img {
+  display: block;
+  width: 100%;
+  max-width: 260px;
+  height: 220px;
+  object-fit: contain;
+  margin-bottom: 1rem;
+}
+
+/* Texto de las tarjetas */
+.catalogo .producto h3 {
+  margin: 0 0 0.75rem;
+  color: #c99a2e;
+  font-size: 1.15rem;
+}
+
+.catalogo .producto__descripcion {
+  width: 100%;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Ajustes para pantallas pequeñas */
+@media (max-width: 480px) {
+  .catalogo__texto {
+    margin-block: 2rem;
+  }
+
+  .catalogo .productos__grid {
+    gap: 1rem;
+  }
+
+  .catalogo .producto {
+    padding: 0.875rem;
+  }
+}
