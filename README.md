@@ -13,7 +13,3 @@ HTML5, CSS3, Git y GitHub.
 
 ## Estado del proyecto
 Estructura HTML, hoja de estilos inicial y recursos multimedia incorporados.
-
-## Práctica de Git Revert
-
-Modificación temporal para comprobar la reversión de commits.
