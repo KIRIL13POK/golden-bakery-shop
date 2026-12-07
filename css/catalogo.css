@@ -111,3 +111,13 @@
     gap: 1.25rem;
   }
 }
+/* Mejora experimental de las tarjetas del catálogo */
+.catalogo .producto {
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.catalogo .producto:hover {
+  transform: translateY(-5px);
+}
